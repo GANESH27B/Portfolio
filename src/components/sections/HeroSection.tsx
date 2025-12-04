@@ -102,7 +102,7 @@ export default function HeroSection() {
                       alt={profilePic.description}
                       fill
                       priority
-                      className="object-cover scale-x-[-1]"
+                      className="object-cover"
                       data-ai-hint={profilePic.imageHint}
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 450px"
                     />
