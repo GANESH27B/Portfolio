@@ -16,17 +16,17 @@ const projects = [
     link: "https://offlineattendance.vercel.app/login",
   },
   {
-    id: "ai-chatbot",
-    title: "AI Chatbot Application",
-    description: "An intelligent chatbot built with an advanced web stack and integrated with the OpenRouter AI API for natural language processing.",
-    technologies: ["React.js", "Node.js", "Tailwind CSS", "MongoDB"],
-    link: "#",
-  },
-  {
     id: "portfolio-website",
     title: "Portfolio Website",
     description: "A personal portfolio website to showcase my skills and projects, built with Next.js and Tailwind CSS.",
     technologies: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+    link: "#",
+  },
+  {
+    id: "competitive-coding",
+    title: "Competitive Coding Platform",
+    description: "A platform for competitive programmers to practice and compete in coding challenges.",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Firebase"],
     link: "#",
   }
 ];
