@@ -72,7 +72,7 @@ export default function SkillsSection() {
                   {category.skills.map((skill) => (
                     <li
                       key={skill}
-                      className="rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary"
+                      className="rounded-full bg-secondary px-3 py-1 text-sm font-medium text-secondary-foreground"
                     >
                       {skill}
                     </li>
