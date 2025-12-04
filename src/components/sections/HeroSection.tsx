@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, Code, Sparkles, User, Briefcase, Star, AppWindow } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 
 export default function HeroSection() {
   const profilePic = PlaceHolderImages.find(p => p.id === "profile-picture");
@@ -73,11 +73,6 @@ export default function HeroSection() {
               <Button asChild variant="ghost" size="icon">
                 <Link href="#" target="_blank" aria-label="LinkedIn">
                   <Linkedin />
-                </Link>
-              </Button>
-               <Button asChild variant="ghost" size="icon">
-                <Link href="#" target="_blank" aria-label="Twitter">
-                  <Twitter />
                 </Link>
               </Button>
             </div>
