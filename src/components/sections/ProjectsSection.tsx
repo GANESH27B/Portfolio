@@ -20,7 +20,7 @@ export default function ProjectsSection() {
         </p>
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => {
-            const image = placeholderImages.find(img => img.id === project.id);
+            const image = placeholderImages.find(img => img.id === project.image);
             return (
               <Card key={project.title} className="flex flex-col overflow-hidden transform transition-transform duration-300 hover:shadow-xl hover:-translate-y-2">
                 {image && (
