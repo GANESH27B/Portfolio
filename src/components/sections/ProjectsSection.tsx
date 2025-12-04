@@ -22,13 +22,6 @@ const projects = [
     technologies: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
     link: "#",
   },
-  {
-    id: "competitive-coding",
-    title: "Competitive Coding Platform",
-    description: "A platform for competitive programmers to practice and compete in coding challenges.",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Firebase"],
-    link: "#",
-  }
 ];
 
 export default function ProjectsSection() {
@@ -43,7 +36,7 @@ export default function ProjectsSection() {
         <p className="mt-4 text-center text-lg text-foreground/80">
           A glimpse into my development work.
         </p>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
           {projects.map((project) => {
             const image = projectImages.find(img => img.id === project.id);
             return (
