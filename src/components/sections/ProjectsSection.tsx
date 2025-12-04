@@ -13,12 +13,14 @@ const projects = [
     title: "Offline & Online Attendance System",
     description: "A comprehensive attendance solution for both web and mobile, featuring seamless online-offline data synchronization.",
     technologies: ["React.js", "Node.js", "MySQL", "React Native", "SQLite"],
+    link: "https://offlineattendance.vercel.app/login",
   },
   {
     id: "ai-chatbot",
     title: "AI Chatbot Application",
     description: "An intelligent chatbot built with an advanced web stack and integrated with the OpenRouter AI API for natural language processing.",
     technologies: ["React.js", "Node.js", "Tailwind CSS", "MongoDB"],
+    link: "#",
   },
 ];
 
@@ -62,7 +64,7 @@ export default function ProjectsSection() {
                 </CardContent>
                 <CardFooter>
                   <Button asChild variant="outline">
-                    <Link href="#" aria-label={`View project: ${project.title}`}>
+                    <Link href={project.link} target="_blank" aria-label={`View project: ${project.title}`}>
                       View Project <ExternalLink className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
