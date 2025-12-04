@@ -70,7 +70,7 @@ export default function Header() {
     >
       <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="#home" className="flex items-center gap-2" onClick={() => setActiveLink('#home')}>
-          <span className="font-headline text-2xl font-bold">GANESH.</span>
+          <span className="font-headline text-2xl font-bold">GANESH</span>
         </Link>
         <nav className="hidden items-center space-x-2 rounded-full border bg-card p-1 md:flex">
           {navLinks.map((link) => (
@@ -96,7 +96,7 @@ export default function Header() {
                     className="flex items-center gap-2 pb-4 border-b"
                     onClick={() => setMobileMenuOpen(false)}
                     >
-                    <span className="font-headline text-lg font-bold">GANESH.</span>
+                    <span className="font-headline text-lg font-bold">GANESH</span>
                     </Link>
                     {navLinks.map((link) => (
                     <NavLink key={link.href} {...link} />
