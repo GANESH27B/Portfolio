@@ -4,28 +4,10 @@ import { AnimatedSection } from "@/components/AnimatedSection";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { placeholderImages } from "@/lib/placeholder-images.json";
+import { projects, placeholderImages } from "@/lib/placeholder-images.json";
 import { ExternalLink } from "lucide-react";
 
-const projects = [
-  {
-    id: "attendance-system",
-    title: "Offline & Online Attendance System",
-    description: "A comprehensive attendance solution for both web and mobile, featuring seamless online-offline data synchronization.",
-    technologies: ["React.js", "Node.js", "MySQL", "React Native", "SQLite"],
-    link: "https://offlineattendance.vercel.app/login",
-  },
-  {
-    id: "portfolio-website",
-    title: "Portfolio Website",
-    description: "A personal portfolio website to showcase my skills and projects, built with Next.js and Tailwind CSS.",
-    technologies: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
-    link: "#",
-  },
-];
-
 export default function ProjectsSection() {
-  const projectImages = placeholderImages.filter(p => projects.some(proj => proj.id === p.id));
   
   return (
     <AnimatedSection id="projects" className="bg-muted/50">
@@ -36,9 +18,9 @@ export default function ProjectsSection() {
         <p className="mt-4 text-center text-lg text-foreground/80">
           A glimpse into my development work.
         </p>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => {
-            const image = projectImages.find(img => img.id === project.id);
+            const image = placeholderImages.find(img => img.id === project.id);
             return (
               <Card key={project.title} className="flex flex-col overflow-hidden transform transition-transform duration-300 hover:shadow-xl hover:-translate-y-2">
                 {image && (

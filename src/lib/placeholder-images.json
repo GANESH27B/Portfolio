@@ -1,22 +1,69 @@
 {
-  "placeholderImages": [
-    {
-      "id": "profile-picture",
-      "description": "A professional headshot of Bommidi Ganesh.",
-      "imageUrl": "/placeholder-image.jpeg",
-      "imageHint": "professional man smiling"
-    },
-    {
-      "id": "attendance-system",
-      "description": "Screenshot of the Offline & Online Attendance System.",
-      "imageUrl": "https://storage.googleapis.com/aif-starlark-docs/public/project_images/40904423-bb02-4467-9371-12c8a74e5088.png",
-      "imageHint": "dashboard interface"
-    },
-    {
-      "id": "portfolio-website",
-      "description": "Screenshot of the portfolio website project.",
-      "imageUrl": "https://images.unsplash.com/photo-1661956602116-aa6865609028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3J0Zm9saW8lMjB3ZWJzaXRlfGVufDB8fHx8MTc2NDgxMjUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "portfolio website"
-    }
-  ]
+  "projects": {
+    "projects": [
+      {
+        "id": "attendance-system",
+        "title": "Offline & Online Attendance System",
+        "description": "A comprehensive attendance solution for both web and mobile, featuring seamless online-offline data synchronization.",
+        "technologies": [
+          "React.js",
+          "Node.js",
+          "MySQL",
+          "React Native",
+          "SQLite"
+        ],
+        "link": "https://offlineattendance.vercel.app/login"
+      },
+      {
+        "id": "portfolio-website",
+        "title": "Portfolio Website",
+        "description": "A personal portfolio website to showcase my skills and projects, built with Next.js and Tailwind CSS.",
+        "technologies": [
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "link": "#"
+      },
+      {
+        "id": "ai-chatbot",
+        "title": "AI Chatbot Application",
+        "description": "An intelligent chatbot built with an advanced web stack and integrated with the OpenRouter AI API for natural language processing.",
+        "technologies": [
+          "React.js",
+          "Node.js",
+          "Tailwind CSS",
+          "MongoDB"
+        ],
+        "link": "#"
+      }
+    ],
+    "placeholderImages": [
+      {
+        "id": "profile-picture",
+        "description": "A professional headshot of Bommidi Ganesh.",
+        "imageUrl": "/placeholder-image.jpeg",
+        "imageHint": "professional man smiling"
+      },
+      {
+        "id": "attendance-system",
+        "description": "Screenshot of the Offline & Online Attendance System.",
+        "imageUrl": "https://storage.googleapis.com/aif-starlark-docs/public/project_images/40904423-bb02-4467-9371-12c8a74e5088.png",
+        "imageHint": "dashboard interface"
+      },
+      {
+        "id": "ai-chatbot",
+        "description": "Screenshot of the AI Chatbot application.",
+        "imageUrl": "https://storage.googleapis.com/aif-starlark-docs/public/project_images/9c0c8a69-6b19-4ee7-9669-768a41838ed6.png",
+        "imageHint": "chatbot interface"
+      },
+      {
+        "id": "portfolio-website",
+        "description": "Screenshot of the portfolio website project.",
+        "imageUrl": "https://images.unsplash.com/photo-1661956602116-aa6865609028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3J0Zm9saW8lMjB3ZWJzaXRlfGVufDB8fHx8MTc2NDgxMjUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+        "imageHint": "portfolio website"
+      }
+    ]
+  }
 }
