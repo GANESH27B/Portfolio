@@ -3,7 +3,7 @@
     {
       "id": "profile-picture",
       "description": "A professional headshot of Bommidi Ganesh.",
-      "imageUrl": "https://storage.googleapis.com/aif-starlark-docs/public/project_images/2e03290b-0b73-4521-a18a-36171305c48b.jpeg",
+      "imageUrl": "/placeholder-image.jpeg",
       "imageHint": "professional man smiling"
     },
     {
