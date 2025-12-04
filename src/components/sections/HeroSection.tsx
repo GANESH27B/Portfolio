@@ -66,7 +66,7 @@ export default function HeroSection() {
             </div>
             <div className="mt-10 flex justify-center lg:justify-start gap-4">
               <Button asChild variant="ghost" size="icon">
-                <Link href="#" target="_blank" aria-label="Github">
+                <Link href="https://github.com/GANESH27B" target="_blank" aria-label="Github">
                   <Github />
                 </Link>
               </Button>
@@ -79,21 +79,6 @@ export default function HeroSection() {
           </div>
           
           <div className="relative flex justify-center lg:justify-end">
-            <div className="absolute bottom-16 -right-4 z-10">
-                <div className="rounded-full border border-border bg-card/80 px-4 py-2 text-sm font-medium flex items-center gap-2 backdrop-blur-sm shadow-lg">
-                    <Star className="h-4 w-4 text-primary" />
-                    Experience <span className="font-bold">1+ Years</span>
-                </div>
-            </div>
-             <div className="absolute bottom-0 left-0 z-10">
-                <div className="rounded-lg border border-border bg-card/80 p-3 text-sm font-medium flex items-center gap-3 backdrop-blur-sm shadow-lg">
-                    <AppWindow className="h-6 w-6 text-primary" />
-                    <div>
-                        <p className="font-bold">Web & Mobile</p>
-                        <p className="text-xs text-foreground/70">App Designer</p>
-                    </div>
-                </div>
-            </div>
              <div className="absolute top-12 left-8 z-10">
                 <div className="rounded-full p-2 border border-border bg-card/80 backdrop-blur-sm shadow-lg">
                    <Code className="h-5 w-5 text-primary" />

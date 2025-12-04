@@ -28,7 +28,7 @@ const socialLinks = [
   {
     name: "GitHub",
     icon: <Github className="h-5 w-5" />,
-    href: "#", // Placeholder
+    href: "https://github.com/GANESH27B",
   },
 ];
 
