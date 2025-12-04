@@ -22,6 +22,13 @@ const projects = [
     technologies: ["React.js", "Node.js", "Tailwind CSS", "MongoDB"],
     link: "#",
   },
+  {
+    id: "portfolio-website",
+    title: "Portfolio Website",
+    description: "A personal portfolio website to showcase my skills and projects, built with Next.js and Tailwind CSS.",
+    technologies: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+    link: "#",
+  }
 ];
 
 export default function ProjectsSection() {
@@ -36,7 +43,7 @@ export default function ProjectsSection() {
         <p className="mt-4 text-center text-lg text-foreground/80">
           A glimpse into my development work.
         </p>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => {
             const image = projectImages.find(img => img.id === project.id);
             return (
@@ -47,7 +54,7 @@ export default function ProjectsSection() {
                     alt={image.description}
                     width={600}
                     height={400}
-                    className="w-full object-cover"
+                    className="w-full object-cover aspect-[3/2]"
                     data-ai-hint={image.imageHint}
                   />
                 )}
@@ -58,7 +65,7 @@ export default function ProjectsSection() {
                 <CardContent className="flex-grow">
                   <div className="flex flex-wrap gap-2">
                     {project.technologies.map((tech) => (
-                      <Badge key={tech} variant="secondary">{tech}</Badge>
+                      <Badge key={tech} variant="secondary" className="bg-yellow-100 text-yellow-800">{tech}</Badge>
                     ))}
                   </div>
                 </CardContent>
