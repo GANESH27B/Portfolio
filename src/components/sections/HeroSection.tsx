@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { placeholderImages } from "@/lib/placeholder-images.json";
 import { ArrowRight } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Github, Linkedin } from "lucide-react";
 
 export default function HeroSection() {
-  const profilePic = PlaceHolderImages.find(p => p.id === "profile-picture");
+  const profilePic = placeholderImages.find(p => p.id === "profile-picture");
 
   return (
     <AnimatedSection

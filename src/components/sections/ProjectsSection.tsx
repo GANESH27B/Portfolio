@@ -4,7 +4,7 @@ import { AnimatedSection } from "@/components/AnimatedSection";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { placeholderImages } from "@/lib/placeholder-images.json";
 import { ExternalLink } from "lucide-react";
 
 const projects = [
@@ -25,7 +25,7 @@ const projects = [
 ];
 
 export default function ProjectsSection() {
-  const projectImages = PlaceHolderImages.filter(p => projects.some(proj => proj.id === p.id));
+  const projectImages = placeholderImages.filter(p => projects.some(proj => proj.id === p.id));
   
   return (
     <AnimatedSection id="projects" className="bg-muted/50">
