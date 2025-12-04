@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Code, Sparkles, User, Briefcase, Star, AppWindow } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Github, Linkedin } from "lucide-react";
 
@@ -71,7 +71,7 @@ export default function HeroSection() {
                 </Link>
               </Button>
               <Button asChild variant="ghost" size="icon">
-                <Link href="#" target="_blank" aria-label="LinkedIn">
+                <Link href="https://www.linkedin.com/in/bommidiganesh27/" target="_blank" aria-label="LinkedIn">
                   <Linkedin />
                 </Link>
               </Button>
@@ -79,12 +79,6 @@ export default function HeroSection() {
           </div>
           
           <div className="relative flex justify-center lg:justify-end">
-             <div className="absolute top-12 left-8 z-10">
-                <div className="rounded-full p-2 border border-border bg-card/80 backdrop-blur-sm shadow-lg">
-                   <Code className="h-5 w-5 text-primary" />
-                </div>
-            </div>
-
             {profilePic && (
               <div className="relative w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] lg:w-[450px] lg:h-[450px]">
                 <div className="absolute inset-0 rounded-full bg-gradient-to-r from-yellow-300 to-orange-400 opacity-80 blur-3xl"></div>

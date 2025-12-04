@@ -23,7 +23,7 @@ const socialLinks = [
   {
     name: "LinkedIn",
     icon: <Linkedin className="h-5 w-5" />,
-    href: "#", // Placeholder
+    href: "https://www.linkedin.com/in/bommidiganesh27/",
   },
   {
     name: "GitHub",
