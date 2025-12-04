@@ -3,14 +3,14 @@
     {
       "id": "profile-picture",
       "description": "A professional headshot of Bommidi Ganesh.",
-      "imageUrl": "https://images.unsplash.com/photo-1616766020199-c3aa2e1762e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2NTM4MTU3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aif-starlark-docs/public/project_images/2e03290b-0b73-4521-a18a-36171305c48b.jpeg",
       "imageHint": "professional man smiling"
     },
     {
       "id": "attendance-system",
       "description": "Screenshot of the Offline & Online Attendance System.",
-      "imageUrl": "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb2Z0d2FyZSUyMHNjcmVlbnNob3R8ZW58MHx8fHwxNzY1MzM5OTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "software screenshot"
+      "imageUrl": "https://storage.googleapis.com/aif-starlark-docs/public/project_images/40904423-bb02-4467-9371-12c8a74e5088.png",
+      "imageHint": "dashboard interface"
     },
     {
       "id": "portfolio-website",
